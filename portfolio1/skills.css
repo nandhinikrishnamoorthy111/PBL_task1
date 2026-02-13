@@ -1,0 +1,96 @@
+.skillnew h1{
+    font-size: 5em;
+    margin-left: 600px;
+    color:  rgb(68, 51, 21);
+    margin-top: 0px;
+    margin-bottom: 100px;
+}
+.skillpic1{
+    width:200px;
+    margin-left: 250px;
+
+}
+.skillpic2{
+    width:180px;
+     margin-left: 130px;
+}
+.skillpic3{
+    width:200px;
+     margin-left: 130px;
+     margin-top: 30px;
+    
+}
+.skillpic4{
+width:400px;
+margin-top: 50px;
+margin-left: 50px;
+}
+.skillpic5{
+    width:300px;
+    margin-top: 70px;
+margin-left: 130px;
+height:200px;
+}
+.skillpic6{
+    width:200px;
+    margin-top: 50px;
+margin-left: 180px;
+
+height:200px;
+}
+.skillpic{
+    margin-top:20px;
+}
+.set1{
+    display: flex;
+}
+.set2{
+    display:flex;
+}
+.bar1{
+    width:170px;
+    height:25px;
+    background-color: rgb(68, 51, 21) ;
+    transform:translateX(10px);
+    margin-left: 180px;
+    border-radius: 10px;
+}
+.bar2{
+ width:170px;
+    height:25px;
+    background-color: rgb(68, 51, 21) ;
+    transform:translateX(10px);
+    margin-left: 180px;
+    border-radius: 10px;
+}
+.bar3{
+ width:170px;
+    height:25px;
+    background-color: rgb(68, 51, 21) ;
+    transform:translateX(10px);
+    margin-left: 180px;
+    border-radius: 10px;
+}
+.bar4{
+width:170px;
+    height:25px;
+    background-color: rgb(68, 51, 21) ;
+    transform:translateX(10px);
+    margin-left: 180px;
+    border-radius: 10px;}
+.bar5{
+ width:170px;
+    height:25px;
+    background-color: rgb(68, 51, 21) ;
+    transform:translateX(10px);
+    margin-left: 180px;
+    border-radius: 10px;
+}
+.bar6{
+ width:170px;
+    height:25px;
+    background-color: rgb(68, 51, 21) ;
+    transform:translateX(10px);
+    margin-left: 180px;
+    border-radius: 10px;
+}
